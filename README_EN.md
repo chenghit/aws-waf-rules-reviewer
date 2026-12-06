@@ -4,6 +4,9 @@
 
 [中文版](README.md)
 
+> [!NOTE]
+> **This project is archived and no longer maintained.** The code stays here as-is. AWS WAF keeps changing, so some checks may go out of date. Confirm findings against the current AWS docs. The notes in [`references/`](references/) still cover what to check in a Web ACL, topic by topic.
+
 A tool for AI coding agents that reviews AWS WAF Web ACL configurations for security issues, misconfigurations, and optimization opportunities. There's nothing to install. Your agent reads [AGENTS.md](AGENTS.md) and follows it. It works with Claude Code, Codex, Cursor, Kiro, and any other agent that can run shell commands.
 
 > [!WARNING]
