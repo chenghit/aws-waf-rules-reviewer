@@ -4,6 +4,9 @@
 
 [English](README_EN.md)
 
+> [!NOTE]
+> **本项目已归档，不再维护。** 代码保留原样。AWS WAF 一直在更新，有些检查项可能会过时，评审结果请对照最新的 AWS 文档确认。[`references/`](references/) 里按主题整理了 Web ACL 该查哪些地方，仍然可以参考。
+
 给 AI 编程 agent 用的 AWS WAF Web ACL 配置评审工具，找安全问题、配置错误和可优化的地方。不用安装。你的 agent 读完 [AGENTS.md](AGENTS.md) 就会照着做。Claude Code、Codex、Cursor、Kiro 都能用，其他能跑 shell 命令的 agent 也行。
 
 > [!WARNING]
